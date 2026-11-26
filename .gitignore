@@ -1,0 +1,10 @@
+/bin/
+/vuln-go
+*.db
+*.db-journal
+*.db.new-*
+*.zip
+*.test
+*.out
+.env
+.DS_Store
